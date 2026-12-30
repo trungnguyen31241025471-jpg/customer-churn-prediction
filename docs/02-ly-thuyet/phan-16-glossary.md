@@ -6,9 +6,9 @@
 |---|---|
 | Churn | Khách hàng ngừng giao dịch với doanh nghiệp |
 | Non-contractual churn | Churn không có tín hiệu huỷ rõ ràng, phải tự định nghĩa bằng ngưỡng thời gian |
-| RFM | Recency, Frequency, Monetary — 3 chỉ số hành vi khách hàng cốt lõi |
+| RFM | Recency, Frequency, Monetary - 3 chỉ số hành vi khách hàng cốt lõi |
 | Black-box model | Mô hình phức tạp, khó hiểu cơ chế ra quyết định |
-| XAI | Explainable AI — các phương pháp giải thích mô hình |
+| XAI | Explainable AI - các phương pháp giải thích mô hình |
 | SHAP | Phương pháp giải thích dựa trên Shapley value từ lý thuyết trò chơi |
 | LIME | Phương pháp giải thích cục bộ bằng mô hình xấp xỉ tuyến tính |
 | Data leakage | Rò rỉ thông tin tương lai/tập test vào quá trình huấn luyện |
@@ -27,6 +27,6 @@
 
 ---
 
-*Tài liệu này tổng hợp toàn bộ khái niệm nền tảng cần thiết cho đề tài, kèm ví dụ số cụ thể và link tham khảo dưới mỗi phần. Khuyến nghị đọc song song với notebook thực hành `thuc-hanh-churn-prediction.ipynb` — lý thuyết sẽ dễ nhớ hơn nhiều khi áp dụng trực tiếp lên dữ liệu Online Retail II.*
+*Tài liệu này tổng hợp toàn bộ khái niệm nền tảng cần thiết cho đề tài, kèm ví dụ số cụ thể và link tham khảo dưới mỗi phần. Khuyến nghị đọc song song với notebook thực hành `thuc-hanh-churn-prediction.ipynb` - lý thuyết sẽ dễ nhớ hơn nhiều khi áp dụng trực tiếp lên dữ liệu Online Retail II.*
 
 > 📚 [Mục lục](README.md) · ← [Phần 13: Deep Learning cơ bản](phan-13-deep-learning.md)
